@@ -49,6 +49,7 @@ sudo apt-get update && sudo apt-get install yarn  ´
 - CORS(agregado al server) es la tecnología que permite esta comunicación, consiste en ciertos encabezados en los pedidos http:
 
   ´ npm i --save cors ´
+  'npm i --save react-router-dom'
    
 
 
