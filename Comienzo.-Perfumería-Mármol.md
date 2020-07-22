@@ -26,7 +26,14 @@ sudo apt-get update && sudo apt-get install yarn  ´
      * Git Blame y GitLens integraciones con git
      * Prettier - Code Formatter code formater
 
-  - Para levantar el servidor :  ´ node server ´
+## **BACKEND**
+
+  - Para levantar el servidor :
+
+     `npm init`
+
+     ´node server´
+     
 
   - Y desde el browser se invoca a [http://localhost3008].
 
@@ -37,9 +44,11 @@ sudo apt-get update && sudo apt-get install yarn  ´
 
   ´ npm install express body-parser --save ´
 
+  ` npm intall 
 
 
- # ****FRONTEND
+
+ ## **** FRONTEND
 
 ´ npm install 
   npx create-react-app frontend 
@@ -48,8 +57,8 @@ sudo apt-get update && sudo apt-get install yarn  ´
 
 - CORS(agregado al server) es la tecnología que permite esta comunicación, consiste en ciertos encabezados en los pedidos http:
 
-  ´ npm i --save cors ´
-  'npm i --save react-router-dom'
+  ´npm i --save cors´
+  ' npm i --save react-router-dom '
    
 
 
