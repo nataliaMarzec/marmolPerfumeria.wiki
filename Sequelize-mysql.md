@@ -10,7 +10,17 @@
 
    ` npm install --save-dev sequelize-cli `
 
-2.Referencias:
+2. Cliente:
+  
+   Otorgar privilegios a db:
+  `
+    mysql> create user 'nombreUsuario' identified by 'miPassword';
+    mysql> grant all privileges on miDb.* to nombreUsuario;        `
+                      
+
+
+
+3.Referencias:
 
   [ReferenceApi](https://sequelize.org/master/identifiers.html)
   - ver sequelize ui heroku
