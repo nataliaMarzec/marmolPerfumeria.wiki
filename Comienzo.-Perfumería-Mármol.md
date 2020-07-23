@@ -23,10 +23,13 @@ sudo apt-get update && sudo apt-get install yarn
   - A falta de visualCode:
   `sudo snap install --classic code`
  
-     <* Babel Javascript para syntax highligthing
-     <* ESLint checkeos de código
-     <* Git Blame y GitLens integraciones con git
-     <* Prettier - Code Formatter code formater
+     <Babel Javascript para syntax highligthing
+
+     <ESLint checkeos de código
+
+     <Git Blame y GitLens integraciones con git
+
+     <Prettier - Code Formatter code formater
 
 ## **BACKEND**
 
@@ -38,19 +41,24 @@ sudo apt-get update && sudo apt-get install yarn
 
   - Y desde el browser se invoca a [http://localhost3008].
 
-  - test: `npm install express body-parser --save`
+  - test: `npm install --save-dev jest`
   
   - Convertir server en RestServer :
+
      + agregar el módulo para obtener el body del request facilmente: `npm install express body-parser --save`
 
 
 
 
- ## **** FRONTEND
+ ## __FRONTEND__  (otra opción yarn)
+
 ~~~
          npm install 
+
          npx create-react-app frontend 
+
          cd frontend 
+
          npm start 
 ~~~
 
