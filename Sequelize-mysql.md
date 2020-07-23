@@ -21,8 +21,6 @@
              
   
 
-     ![comandosSequelize](https://user-images.githubusercontent.com/43456410/88246335-94054c00-cc70-11ea-9682-10d510559cc7.jpg)
-
 
         
                     
@@ -38,4 +36,6 @@
 
 
 
+
+     ![comandosSequelize](https://user-images.githubusercontent.com/43456410/88246335-94054c00-cc70-11ea-9682-10d510559cc7.jpg)
 
