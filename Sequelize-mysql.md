@@ -13,11 +13,12 @@
 2. Cliente:
   
    Otorgar privilegios a db:
+~~~
+   mysql> create user 'nombreUsuario' identified by 'miPassword';
 
-  `mysql> create user 'nombreUsuario' identified by 'miPassword';
-
-   mysql> grant all privileges on miDb.* to nombreUsuario;`
-                      
+   mysql> grant all privileges on miDb.* to nombreUsuario;
+~~~       
+             
      ![cli](pictures/avatar.png "titulo")
 
 
