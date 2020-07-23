@@ -18,13 +18,8 @@
 
    mysql> grant all privileges on miDb.* to nombreUsuario;`
                       
-     
-    * _Utilizando Sequelize-cli:_
+     ![cli](pictures/avatar.png "titulo")
 
-         | _Comando_          | Cantidad   | Precio |
-         | :-------           | :------:   | -----: |
-         | Item 1             | 15         | 150€   |
-         | Item 2             | 3250       | 23,65€ |
 
         
                     
