@@ -44,6 +44,51 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 4.Referencias:
 
   - [ReferenceApi](https://sequelize.org/master/identifiers.html)
